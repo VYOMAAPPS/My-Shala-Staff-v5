@@ -1,0 +1,49 @@
+
+name: Build My Shala Staff APK
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Java
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - name: Setup Flutter
+        uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          cache: true
+
+      - name: Extract Staff Project
+        run: |
+          mkdir -p source
+          unzip -q school_erp_staff_app_v3.8.0.zip -d source
+
+      - name: Install Flutter Dependencies
+        working-directory: source/school_erp_staff_app_v3.8.0
+        run: flutter pub get
+
+      - name: Build Staff APK
+        working-directory: source/school_erp_staff_app_v3.8.0
+        run: flutter build apk --debug
+
+      - name: Upload Staff APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: My-Shala-Staff-APK
+          path: source/school_erp_staff_app_v3.8.0/build/app/outputs/flutter-apk/app-debug.apk
+          if-no-files-found: error
+          retention-days: 14
