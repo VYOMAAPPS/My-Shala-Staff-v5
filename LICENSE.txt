@@ -1,0 +1,567 @@
+PROJECTWORLDS COMMERCIAL SOURCE CODE LICENSE
+Multi School ERP — Multi-School ERP SaaS Script + Mobile Apps V3.6.0
+Copyright (c) 2026 ProjectWorlds — www.projectworlds.com
+Product: www.multischoolerp.com
+Author: Yugesh Kumar Verma
+Contact: contact@projectworlds.com | +91 6263056779
+
+Licence version: 3.6.0 (August 2026). Supersedes all previous versions.
+
+===============================================================
+IMPORTANT: READ THIS LICENSE CAREFULLY BEFORE USING THIS SOFTWARE
+===============================================================
+
+This software and its source code ("Original Work") is the exclusive
+intellectual property of ProjectWorlds. Originality is established
+through publicly timestamped records including GitHub repository
+history, YouTube channel publications, and website content at
+projectworlds.com and multischoolerp.com — all predating any sale
+or distribution.
+
+If you have a question this file does not answer, ask before you buy
+or deploy: contact@projectworlds.com. Section 16 answers the questions
+we are asked most often.
+
+---------------------------------------------------------------
+0. DEFINITIONS
+---------------------------------------------------------------
+
+0.1 "ProjectWorlds" means ProjectWorlds, proprietor Yugesh Kumar
+    Verma, of www.projectworlds.com — the parent company, publisher,
+    author, copyright holder and licensor of the Software. The
+    Software is published under the "Multi School ERP" product brand
+    at www.multischoolerp.com, owned and operated by ProjectWorlds.
+    Either name means the same legal entity.
+
+0.2 "Buyer" or "Licensee" means the individual or legal entity that
+    has paid for the Software and to whom it was delivered.
+
+0.3 "Software" or "Original Work" means the Multi-School ERP SaaS
+    Script V3.6.0 — the Laravel backend, the Super Admin panel, the
+    three Flutter mobile applications (Parent/Student, Staff/Admin,
+    Driver), the Windows Biometric Sync Agent, database migrations
+    and seeders, and all accompanying documentation.
+
+0.4 "Derivative Work" means any version of the Software the Buyer has
+    modified, extended, rebranded or built upon.
+
+0.5 "End Client" means a school, institution or organisation to whom
+    the Buyer provides access to a deployed instance, free or paid.
+
+0.6 "Deployment" means one installed, running instance of the
+    Software on a server under the Buyer's control, regardless of how
+    many End Clients that instance serves.
+
+---------------------------------------------------------------
+1. COPYRIGHT OWNERSHIP
+---------------------------------------------------------------
+
+1.1 ProjectWorlds retains full copyright and intellectual property
+    ownership of this Original Work.
+
+1.2 No part of this license transfers copyright ownership to the buyer.
+    The buyer receives a license to use, modify, and deploy — not
+    ownership of the original codebase.
+
+1.3 The buyer may not claim authorship or copyright over the unmodified
+    Original Work under any circumstances.
+
+1.4 ProjectWorlds warrants that, to the best of its knowledge, it is
+    the author of the Original Work, is entitled to grant this license,
+    and that the Original Work does not knowingly infringe the
+    intellectual property rights of any third party.
+
+---------------------------------------------------------------
+2. LICENSE GRANT
+---------------------------------------------------------------
+
+Upon full payment, the buyer is granted a non-exclusive, perpetual,
+worldwide, royalty-free license to:
+
+2.1 Install and deploy this software on unlimited servers.
+
+2.2 Modify the source code and create derivative works.
+
+2.3 Use modified or unmodified versions for commercial purposes,
+    client projects, and SaaS deployments without paying additional
+    fees or royalties to ProjectWorlds.
+
+2.4 Claim ownership of their own modifications and additions only.
+    The underlying original codebase remains the property of
+    ProjectWorlds.
+
+2.5 The license is PERPETUAL. It does not expire, cannot be revoked
+    for non-renewal, and does not depend on any continuing payment.
+    Expiry of the support and update period (Section 9) does not
+    affect the buyer's right to keep using the Software forever.
+
+2.6 The Software contains NO license key, activation server, domain
+    lock, expiry timer, remote kill switch, telemetry or phone-home
+    mechanism. It runs with no dependency on ProjectWorlds'
+    infrastructure and keeps running if ProjectWorlds ceases to trade.
+
+2.7 The Software is delivered as complete, UNENCRYPTED and
+    NON-OBFUSCATED source code. No component is encoded with ionCube,
+    SourceGuardian, Zend Guard or any equivalent, and no compiled-only
+    file is substituted for source.
+
+2.8 The license is granted to the buyer as a single legal entity and
+    extends to the buyer's employees, contractors and agents acting
+    on the buyer's behalf.
+
+2.9 The license may be TRANSFERRED ONCE, in whole and not in part, on
+    a genuine sale, merger or transfer of the buyer's business,
+    provided ProjectWorlds is notified in writing and the transferee
+    accepts these terms in full. The buyer must then cease all use
+    and destroy retained copies.
+
+---------------------------------------------------------------
+3. PERMITTED USE — EXPRESSLY GRANTED RIGHTS
+---------------------------------------------------------------
+
+3.1 UNLIMITED DEPLOYMENTS. Install and operate the Software on an
+    unlimited number of servers, virtual machines, containers and
+    hosting environments, in any country, at no extra cost.
+
+3.2 UNLIMITED TENANTS AND USERS. There is no cap on schools,
+    branches, staff, students, parents or concurrent users. No
+    per-school, per-seat, per-student or per-transaction fee is
+    payable to ProjectWorlds at any time.
+
+3.3 NON-PRODUCTION COPIES. Keep unlimited additional copies for
+    development, staging, testing, training, demonstration, disaster
+    recovery and backup.
+
+3.4 COMMERCIAL USE. Operate a paid SaaS platform, deliver client
+    projects, and charge End Clients subscription, setup, hosting or
+    maintenance fees. All such revenue belongs entirely to the buyer.
+
+3.5 REBRANDING AND WHITE-LABELLING. Replace the product name, logo,
+    colour scheme, domain, email templates, application identifiers,
+    app store listings and all user-facing branding with your own.
+    There is NO obligation to display "Powered by ProjectWorlds"
+    anywhere in the user interface.
+
+3.6 MOBILE APP PUBLISHING. Compile, sign and publish the three mobile
+    applications to Google Play, the Apple App Store and any other
+    channel under the BUYER'S OWN developer accounts, application
+    identifiers and branding. Developer account fees, store review
+    and store compliance are the buyer's responsibility.
+
+3.7 THIRD-PARTY DEVELOPERS. Engage any employee, freelancer, agency
+    or third-party developer to install, host, customise, extend or
+    maintain your copy, and grant them the source access needed to do
+    so. They act on your behalf and gain no independent license.
+
+3.8 OWNERSHIP OF MODIFICATIONS. You own outright all original code,
+    modules, integrations, designs and content you create on top of
+    the Software, and may license or commercialise those additions
+    freely. This does not extend to the underlying Original Work.
+
+3.9 SECTOR FLEXIBILITY. Although designed for schools, you may adapt
+    and deploy the Software for colleges, universities, coaching
+    centres, training institutes or any other educational or
+    organisational context without further permission.
+
+---------------------------------------------------------------
+4. RESTRICTIONS
+---------------------------------------------------------------
+
+4.1 The buyer may NOT resell, sublicense, rent, lease, lend, publish
+    or otherwise redistribute the original unmodified source code to
+    third parties as their own product, or as a stand-alone code
+    product, without prior written permission from ProjectWorlds.
+
+4.2 The buyer may NOT list, upload or distribute the Software — in
+    whole or in substantial part, modified or unmodified — on any
+    code marketplace (including CodeCanyon, Envato, Gumroad or
+    similar), public code repository, file-sharing service, torrent
+    network or nulled-script site.
+
+4.3 The buyer may NOT remove, alter, conceal or relocate this license
+    file from the project directory, nor strip copyright headers from
+    source files. This applies to the CODE REPOSITORY ONLY and does
+    NOT restrict the white-labelling rights granted in clause 3.5.
+
+4.4 The buyer may NOT file any copyright, intellectual property,
+    or ownership claim against ProjectWorlds in relation to
+    this Original Work.
+
+4.5 Any redistribution of the unmodified source code that
+    ProjectWorlds has expressly permitted in writing must retain
+    acknowledgment that the original work belongs to ProjectWorlds
+    (www.projectworlds.com).
+
+4.6 The buyer may NOT grant an End Client any right to redistribute
+    the source code. An End Client receives the use of a running
+    service, not a code license.
+
+4.7 The buyer may NOT use the ProjectWorlds or Multi School ERP name,
+    logo or trademarks to market, endorse or imply endorsement of a
+    Derivative Work, except for factual attribution under clause 4.5.
+
+4.8 Each purchase licenses ONE buyer entity. A single license may not
+    be used to distribute the source code to multiple independent
+    businesses, partners or resellers; each requires its own license.
+
+    THE DISTINCTION IN ONE LINE: you are free to build and sell an
+    unlimited PRODUCT and an unlimited SERVICE on top of this code.
+    What you may not do is sell THE CODE ITSELF as a competing copy
+    of what you bought.
+
+---------------------------------------------------------------
+5. DERIVATIVE WORKS & RESALE
+---------------------------------------------------------------
+
+5.1 The buyer may build and sell their own product or SaaS platform
+    based on a modified version of this script.
+
+5.2 Such derivative products are entirely the buyer's own
+    responsibility. ProjectWorlds has no obligation, liability,
+    or involvement in derivative works — including their performance,
+    security, legality, availability or commercial success.
+
+5.3 ProjectWorlds does not restrict the buyer from using this
+    code to build client projects, white-label products, or
+    commercial SaaS platforms, and claims no share of the revenue.
+
+5.4 Where the buyer resells access to a deployed instance, the
+    contractual relationship is exclusively between the buyer and
+    their End Client. ProjectWorlds is not a party to it, offers no
+    support to End Clients, and accepts no liability toward them.
+
+5.5 The buyer is solely responsible for the terms of service, privacy
+    policy, refund policy, service levels and regulatory compliance
+    offered to their own End Clients.
+
+---------------------------------------------------------------
+6. THIRD-PARTY COMPONENTS & EXTERNAL SERVICES
+---------------------------------------------------------------
+
+6.1 The Software incorporates open-source components — including the
+    Laravel framework, the Flutter SDK and a number of PHP and Dart
+    packages — each governed by its own license (predominantly MIT).
+    Those licenses continue to apply to those components and are not
+    overridden by this file.
+
+6.2 The Software integrates with external commercial services the
+    buyer must obtain and pay for independently, including without
+    limitation: payment gateways (Stripe, Razorpay, PayPal and
+    others), SMS and WhatsApp gateways, Google Maps, Firebase Cloud
+    Messaging, AI providers (Google Gemini, OpenAI), email delivery
+    services and cloud storage providers.
+
+6.3 ALL third-party service accounts, API keys, credits and charges
+    are the buyer's own. ProjectWorlds supplies the integration code
+    only. No service credits, API keys or trial accounts are included.
+
+6.4 ProjectWorlds is not liable for any change, deprecation, price
+    increase, outage or termination of a third-party service, nor for
+    resulting loss of functionality. Adapting to a third party's
+    breaking API change is treated as a maintenance update where
+    reasonably practicable during the update period, and as custom
+    development thereafter.
+
+6.5 Hardware integrations (ZKTeco / eSSL biometric devices, IP
+    cameras, GPS trackers, barcode scanners and printers) are
+    supported at protocol level. ProjectWorlds does not supply
+    hardware and cannot guarantee compatibility with every
+    manufacturer, firmware version or model variant.
+
+---------------------------------------------------------------
+7. DATA OWNERSHIP, PRIVACY & COMPLIANCE
+---------------------------------------------------------------
+
+7.1 ALL DATA ENTERED INTO A BUYER'S DEPLOYMENT BELONGS TO THE BUYER
+    AND THEIR END CLIENTS. ProjectWorlds has no access to it, does
+    not receive it, does not process it, and cannot retrieve it.
+
+7.2 The Software transmits no data to ProjectWorlds. It runs entirely
+    on infrastructure the buyer controls.
+
+7.3 Where the buyer grants ProjectWorlds temporary server or database
+    access for installation or support, that access is used solely
+    for that purpose, treated as confidential under Section 12, and
+    relinquished on completion.
+
+7.4 The Software handles personal data relating to children. THE
+    BUYER IS THE DATA CONTROLLER (and End Clients may be joint or
+    independent controllers) for all such data. ProjectWorlds is
+    neither a controller nor a processor of it.
+
+7.5 Compliance with applicable data protection law — including
+    India's Digital Personal Data Protection Act, the EU/UK GDPR, and
+    local education-sector regulation — is the buyer's sole
+    responsibility. This includes lawful consent, privacy notices,
+    data subject rights, retention, and governing use of the CCTV and
+    location-tracking features, which ship with technical safeguards
+    but are configured and operated entirely by the buyer.
+
+7.6 The buyer is responsible for maintaining backups of their own
+    deployments. The Software includes backup tooling; configuring,
+    verifying and testing restores is the buyer's responsibility.
+
+---------------------------------------------------------------
+8. DISCLAIMER OF WARRANTY
+---------------------------------------------------------------
+
+8.1 This software is provided "as is" without warranty of any kind,
+    express or implied, including but not limited to warranties of
+    merchantability, fitness for a particular purpose, title, or
+    non-infringement, save as expressly stated in clause 1.4.
+
+8.2 ProjectWorlds does not guarantee that this software will be
+    error-free, uninterrupted, or suitable for every use case,
+    jurisdiction, curriculum, board or regulatory regime.
+
+8.3 The buyer assumes full responsibility for testing and validating
+    the software for their specific deployment environment.
+
+8.4 No advice, information or statement — verbal, WhatsApp, email or
+    marketing material — creates any warranty not stated in this file.
+
+---------------------------------------------------------------
+9. SUPPORT & UPDATES
+---------------------------------------------------------------
+
+9.1 One (1) year of software updates and bug fixes is included
+    from the date of purchase, covering the web panel, all three
+    mobile applications and the Windows agent.
+
+9.2 Updates are supplied as source code packages with a written
+    update guide. Applying an update to the buyer's servers is the
+    buyer's responsibility.
+
+9.3 Free installation support is provided for one (1) production
+    deployment only. Additional deployments are chargeable.
+
+9.4 SUPPORT COVERS: defects in the Original Work as delivered,
+    installation guidance for the one included deployment, update
+    guidance, and clarification of documented functionality.
+
+9.5 SUPPORT DOES NOT COVER: custom feature development; code the
+    buyer or a third party wrote or modified; server administration,
+    hosting, DNS, SSL or email deliverability; third-party service
+    configuration or costs; training of staff or End Clients; data
+    entry or migration from another system; or app store submission
+    and review handling. These are separately billed services.
+
+9.6 Where the buyer has modified the Software, ProjectWorlds may
+    require the issue to be reproduced on an UNMODIFIED copy before
+    investigating. Debugging the buyer's own modifications is
+    chargeable custom work.
+
+9.7 Support is provided via WhatsApp and email during business hours
+    (Monday–Saturday, IST). No specific response-time service level
+    is committed to or implied.
+
+9.8 After the one-year period the Software keeps working in
+    perpetuity under Section 2, but the buyer is no longer entitled
+    to new updates or support. Renewal, where offered, is priced
+    separately and at ProjectWorlds' discretion.
+
+9.9 ProjectWorlds does not guarantee that every future release will
+    be backward-compatible with modifications the buyer has made to
+    the original files.
+
+9.10 No refund will be issued after source code has been delivered,
+    as this is a digital product. Where payment has been received but
+    the source code has NOT yet been delivered, a full refund may be
+    requested. A change of mind, a change of business plans, a lack
+    of technical capability, or the discovery of a feature the buyer
+    assumed was present but did not verify, are not grounds for
+    refund. Review the demo and ask every question before paying.
+
+---------------------------------------------------------------
+10. LIMITATION OF LIABILITY
+---------------------------------------------------------------
+
+10.1 ProjectWorlds shall not be held liable for any direct, indirect,
+    incidental, special, punitive or consequential damages arising
+    from the use, modification, or deployment of this software.
+
+10.2 This includes but is not limited to: data loss, financial loss,
+    loss of profit or business, security breaches, unauthorised
+    access, regulatory penalties, legal disputes, reputational harm,
+    or service downtime.
+
+10.3 WHERE LIABILITY CANNOT LAWFULLY BE EXCLUDED, PROJECTWORLDS'
+    TOTAL AGGREGATE LIABILITY IS LIMITED TO THE AMOUNT ACTUALLY PAID
+    BY THE BUYER FOR THE SOFTWARE.
+
+10.4 ProjectWorlds is not responsible for any modifications made by
+    the buyer or any third party after delivery of the Original Work.
+
+10.5 Any modified version of this software is solely the responsibility
+    of the party who made such modifications.
+
+10.6 Any third party who receives a modified version of this software
+    from a buyer cannot hold ProjectWorlds liable for that version's
+    performance, security, or legality.
+
+---------------------------------------------------------------
+11. INDEMNIFICATION
+---------------------------------------------------------------
+
+11.1 The buyer agrees to indemnify and hold ProjectWorlds, its owner,
+    and its team harmless from any claims, damages, disputes, or
+    legal proceedings arising from the buyer's use, modification,
+    deployment, or distribution of this software.
+
+11.2 This indemnity extends to claims brought by the buyer's End
+    Clients, their staff, students, parents, or any regulatory
+    authority in respect of a deployment operated by the buyer.
+
+11.3 This indemnity survives termination or expiry of this license.
+
+---------------------------------------------------------------
+12. CONFIDENTIALITY
+---------------------------------------------------------------
+
+12.1 The source code, architecture and documentation are confidential
+    to ProjectWorlds. The buyer will not disclose them to any party
+    other than those permitted under clause 3.7.
+
+12.2 The buyer will take reasonable measures to protect the source
+    code from unauthorised access, including securing repositories,
+    servers and credentials.
+
+12.3 ProjectWorlds will keep confidential any buyer information,
+    credentials or data it encounters while providing installation or
+    support assistance.
+
+---------------------------------------------------------------
+13. TERMINATION
+---------------------------------------------------------------
+
+13.1 The perpetual license in Section 2 may be terminated by
+    ProjectWorlds ONLY on a material breach of Section 4 — in
+    particular unauthorised redistribution or public publication of
+    the source code.
+
+13.2 ProjectWorlds will give written notice of the alleged breach and
+    allow thirty (30) days to remedy it before terminating.
+
+13.3 On termination for breach, the buyer must cease all use and
+    destroy all copies. No refund is payable.
+
+13.4 Sections 1, 10, 11, 12 and 14 survive termination.
+
+---------------------------------------------------------------
+14. GOVERNING LAW
+---------------------------------------------------------------
+
+14.1 This license is governed by the laws of India.
+
+14.2 Any disputes shall be subject to the exclusive jurisdiction of
+    courts in India.
+
+14.3 The parties will attempt in good faith to resolve any dispute by
+    direct discussion before commencing proceedings.
+
+14.4 Neither party is liable for failure to perform due to causes
+    beyond reasonable control, including natural disaster, war, civil
+    unrest, government action, internet or power failure, or the
+    outage of a third-party service.
+
+14.5 If any provision is held invalid or unenforceable, it is severed
+    and the remainder continues in full force. A failure to enforce a
+    provision is not a waiver of the right to enforce it later.
+
+14.6 By making payment and using this software, the buyer confirms
+    they have read, understood, and agreed to all terms of
+    this license.
+
+---------------------------------------------------------------
+15. ENTIRE AGREEMENT
+---------------------------------------------------------------
+
+15.1 This file, together with the sales quotation issued to the
+    buyer, constitutes the entire agreement and supersedes all prior
+    discussions, proposals and representations. Where the two differ,
+    the quotation prevails for commercial matters (price, delivery,
+    validity) and this file prevails for code-level obligations.
+
+15.2 Nothing here creates a partnership, joint venture, agency or
+    employment relationship between ProjectWorlds and the buyer.
+
+---------------------------------------------------------------
+16. QUICK ANSWERS
+---------------------------------------------------------------
+
+These plain-English answers are explanatory. Where they appear to
+conflict with Sections 0-15, those Sections govern.
+
+Q: Do I own the code?
+A: You own a perpetual license to use, modify and deploy it. You do
+   not own the copyright. Everything YOU add is 100% yours. (2, 3.8, 1)
+
+Q: Can I sell this to schools as my own product or SaaS?
+A: Yes. Rebrand it, host it, charge whatever you want. The revenue is
+   entirely yours. (3.4, 3.5, 5.1)
+
+Q: Do I pay a royalty, revenue share or per-school fee?
+A: No. Never. The purchase price is the only money that ever comes to
+   ProjectWorlds, whether you run one school or ten thousand. (3.2)
+
+Q: Can I remove all your branding?
+A: Yes, completely — name, logo, colours, domain, emails, app names.
+   No "Powered by" requirement. Only this LICENSE file must stay in
+   the code folder, where your users never see it. (3.5, 4.3)
+
+Q: How many servers can I install it on?
+A: Unlimited. Note free INSTALLATION HELP covers one production
+   deployment; the license itself has no limit. (3.1, 3.3, 9.3)
+
+Q: Is the code encrypted, domain-locked, or does it phone home?
+A: No, no and no. Fully unencrypted source, no license key, no
+   activation server, no telemetry. (2.6, 2.7)
+
+Q: What happens after one year — does it stop working?
+A: No. The license is perpetual. You only stop receiving new updates
+   and support. (2.5, 9.8)
+
+Q: Can I resell the source code itself to another developer?
+A: No. That is the one real restriction. Sell an unlimited product and
+   service built on the code — not the code itself. (4.1, 4.2, 4.8)
+
+Q: Can I hire my own developer to change it?
+A: Yes, any employee, freelancer or agency. (3.7)
+
+Q: Can I publish the mobile apps under my own Play Store / App Store
+   account?
+A: Yes, with your own app IDs and branding. Store fees, review and
+   compliance are yours. (3.6)
+
+Q: Who pays for SMS, WhatsApp, Maps, Firebase and AI keys?
+A: You do, directly to those providers. We supply the integration code
+   only; no credits or keys are included. (6.2, 6.3)
+
+Q: Who owns the school data — can you see it?
+A: You and your schools own it. We cannot see it. Nothing is sent to
+   us. (7.1, 7.2)
+
+Q: Who is responsible for GDPR / DPDP compliance?
+A: You are, including how you configure the CCTV and GPS features.
+   (7.4, 7.5)
+
+Q: What if ProjectWorlds stops operating?
+A: Nothing breaks. No license server means no dependency on us. (2.6)
+
+Q: Can I get a refund?
+A: Before delivery, yes. After the source code is sent, no. (9.10)
+
+Q: Is there a limit on schools, students or users?
+A: None. Only your server hardware limits you. (3.2)
+
+Q: Can I use it for colleges or coaching institutes?
+A: Yes, no further permission needed. (3.9)
+
+Q: What if I sell my business — does the license transfer?
+A: Yes, once, in full, with written notice to us. (2.9)
+
+===============================================================
+ProjectWorlds — Your EdTech Empire Starts Here
+www.multischoolerp.com | www.projectworlds.com
+contact@projectworlds.com | +91 6263056779
+===============================================================
